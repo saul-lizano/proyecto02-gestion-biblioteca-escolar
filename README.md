@@ -1,0 +1,2 @@
+# Biblioteca CEIP Andres Manjon
+Este fue el segundo proyecto que desarrollé. Consiste en un sistema de gestión para la biblioteca del centro educativo Andrés Manjón, diseñado para facilitar el control de préstamos, usuarios y catálogo de libros.
